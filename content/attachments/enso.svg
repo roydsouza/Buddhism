@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Ensō — the brush circle of emptiness and effortlessness">
+  <path d="M84,30 C64,16 36,20 26,44 C14,72 34,102 64,102 C88,102 104,84 100,60" fill="none" stroke="#2b2824" stroke-width="7" stroke-linecap="round"/>
+  <path d="M84,30 C90,34 96,42 99,52" fill="none" stroke="#2b2824" stroke-width="3.2" stroke-linecap="round" opacity="0.6"/>
+  <rect x="90" y="92" width="20" height="20" rx="3" fill="none" stroke="#b5443a" stroke-width="2"/>
+  <path d="M95,102 h10 M100,97 v10" stroke="#b5443a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

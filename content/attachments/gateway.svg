@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="480" height="120" role="img" aria-label="An open gateway with light beyond — a doorway into the teachings">
+  <line x1="44" y1="104" x2="436" y2="104" stroke="#2b2824" stroke-width="1.4" opacity="0.35" stroke-linecap="round"/>
+  <circle cx="240" cy="66" r="30" fill="#e0a458" opacity="0.40"/>
+  <circle cx="240" cy="66" r="16" fill="#eec98a" opacity="0.55"/>
+  <g fill="none" stroke="#2b2824" stroke-width="5" stroke-linecap="round">
+    <path d="M214,104 L214,42"/>
+    <path d="M266,104 L266,42"/>
+    <path d="M206,42 Q240,31 274,42"/>
+  </g>
+  <g stroke="#2b2824" stroke-width="1.2" opacity="0.30" stroke-linecap="round">
+    <path d="M120,104 C160,98 190,96 210,96"/>
+    <path d="M360,104 C320,98 290,96 270,96"/>
+  </g>
+  <rect x="410" y="86" width="18" height="18" rx="3" fill="none" stroke="#b5443a" stroke-width="1.8"/>
+  <path d="M415,95 h8 M419,91 v8" stroke="#b5443a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

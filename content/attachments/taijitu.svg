@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Taijitu — the yin-yang symbol of Daoism">
+  <circle cx="60" cy="60" r="52" fill="#efe7d6" stroke="#b5443a" stroke-width="3"/>
+  <path d="M60,8 a26,26 0 0,0 0,52 a26,26 0 0,1 0,52 a52,52 0 0,1 0,-104 z" fill="#2b2824"/>
+  <circle cx="60" cy="34" r="9" fill="#efe7d6"/>
+  <circle cx="60" cy="86" r="9" fill="#2b2824"/>
+</svg>
