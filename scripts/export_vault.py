@@ -70,6 +70,15 @@ PRIVATE_ROW = re.compile(r"^\|[^\n]*\*\*(About This Vault|Inbox|Incoming)\*\*[^\
 PRIVATE_ROWS = 0
 
 
+def sibling_has(base: str, page: str) -> bool:
+    """For a site built from a sibling repo here, check the page was exported; other sites are trusted."""
+    site = base.rstrip("/").rsplit("/", 1)[-1]
+    content = REPO.parent / site / "content"
+    if not content.is_dir():
+        return True
+    return (content / f"{page}.md").is_file()
+
+
 def published_link(m: re.Match) -> str:
     """[label](obsidian://open?vault=V&file=F) into a published vault -> its public page."""
     from urllib.parse import parse_qs, unquote
@@ -81,7 +90,7 @@ def published_link(m: re.Match) -> str:
     if page == vault:
         return f"[{m.group(1)}]({base})"
     slug = "/".join(part.replace(" ", "-") for part in unquote(page).split("/"))
-    if f"{base}{slug}" in UNPUBLISHED_LINKS:
+    if f"{base}{slug}" in UNPUBLISHED_LINKS or not sibling_has(base, unquote(page)):
         return m.group(1)
     return f"[{m.group(1)}]({base}{slug})"
 
