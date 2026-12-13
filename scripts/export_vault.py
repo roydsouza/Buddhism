@@ -27,7 +27,8 @@ CONTENT = REPO / "content"
 PUBLIC_ABOUT = REPO / "site" / "About.md"
 SITE_PATH = "/"  # Quartz treats a leading / as the site root and makes it relative
 
-EXCLUDE_NAMES = {".git", ".obsidian", ".trash", ".coven-vault", ".gitignore", ".DS_Store", "__pycache__",
+EXCLUDE_NAMES = {"Update Log.md",  # the nightly Sibyl-written log is private working notes (2026-12-12)
+                 ".git", ".obsidian", ".trash", ".coven-vault", ".gitignore", ".DS_Store", "__pycache__",
                  # Working files and the older, untriaged notes.
                  "Incoming", "Inbox.md", "About This Vault.md", "README.md", "CLAUDE.md",
                  "legacy-triage", "legacy-buddhism-triage", "templates"}
@@ -204,6 +205,7 @@ def published_list(vault: Path) -> str:
 def transform(text: str) -> str:
     # Directory breadcrumb (vault navigation only).
     text = re.sub(r"^📚 \[Directory ↗\]\(obsidian://[^)]*\) › [^\n]*\n\n?", "", text, flags=re.M)
+    text = re.sub(r"^📝 \[\[Update Log\|What's new\]\][^\n]*\n?\n?", "", text, flags=re.M)
     # Links into published vaults -> their public pages.
     text = re.sub(r"\[([^\]]+)\]\(obsidian://open\?([^)]*)\)", published_link, text)
     # Other obsidian:// links -> their label.
