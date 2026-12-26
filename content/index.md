@@ -28,6 +28,7 @@ The study and practice of the Dhamma: the teachings, the path, the traditions an
 
 ## 📖 Study
 - Texts and study · Sutta hub · Sutta study guide · Visuddhimagga notes · Bhāvanākrama
+- 🎬 Videos: the four Dhamma video shelves (practice, meditation, Pāḷi, suttas)
 - Dharma resources
 
 ## 🌐 On this site
